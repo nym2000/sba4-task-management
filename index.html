@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Task Manager</h1>
+
+  <!-- Fields -->
+  <div class="input-section">
+    <label for="task-name">Task Name</label>
+    <input type="text" id="task-name" placeholder="Do the dishes">
+
+    <label for="task-category">Category</label>
+    <select id="task-category">
+      <option value="Work">Work</option>
+      <option value="School">School</option>
+      <option value="Personal">Personal</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label for="task-deadline">Deadline</label>
+    <input type="date" id="task-deadline">
+
+    <label for="task-status">Status</label>
+    <select id="task-status">
+      <option value="Not Started">Not Started</option>
+      <option value="In Progress">In Progress</option>
+    </select>
+
+    <button id="add-btn" onclick="addTask()">Add Task</button>
+  </div>
+
+  <!-- Filter choices -->
+  <div class="filter-section">
+    <label>Filter by Status:</label>
+    <select id="filter-status" onchange="displayTasks()">
+      <option value="All">All</option>
+      <option value="Not Started">Not Started</option>
+      <option value="In Progress">In Progress</option>
+      <option value="Completed">Completed</option>
+      <option value="Overdue">Overdue</option>
+    </select>
+
+    <label>Filter by Category:</label>
+    <select id="filter-category" onchange="displayTasks()">
+      <option value="All">All</option>
+      <option value="Work">Work</option>
+      <option value="School">School</option>
+      <option value="Personal">Personal</option>
+      <option value="Other">Other</option>
+    </select>
+  </div>
+
+  <!-- Task list -->
+  <ul id="task-list"></ul>
+  <script src="app.js"></script>
+
+</body>
+
+</html>

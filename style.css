@@ -1,0 +1,81 @@
+body {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#add-btn {
+  background-color: lightblue;
+  color: black;
+  border: n;
+  width: 100%;
+}
+
+.filter-section {
+  margin: 20px 0;
+}
+
+#task-list {
+  font-size: 18px;
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-details {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-size: 10px;
+  margin-left: 8px;
+}
+
+.badge-in-progress {
+  background: #d0eaff;
+}
+
+.badge-completed {
+  background: #d4f5d4;
+}
+
+.badge-overdue {
+  background: #ffd6d6;
+}
+
+.badge-not-started {
+  background: #ececec;
+}
